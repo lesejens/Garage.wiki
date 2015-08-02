@@ -24,7 +24,7 @@
 | 7   | Input 3    | C5     |
 | 8   | Input 4    | D2     |
 
-## Connector K3 (Digital In Bank 2 + )
+## Connector K3 (Digital In Bank 2 + 5V)
 
 | Nr. |Comment     |Arduino |
 |----:|------------|--------|
