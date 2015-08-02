@@ -1,9 +1,0 @@
-## Connector K5 (Power Supply)
-
-{|
-Nr.|Comment|-
-2|+24VDC|-
-1|GND
-|}
-
-
