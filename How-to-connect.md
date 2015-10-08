@@ -13,26 +13,26 @@
 
 ## Connector K2 (Digital In Bank 1 + 1Wire Bus)
 
-| Nr. |Comment     |Arduino |
-|----:|------------|--------|
-| 1   | +5V 1Wire  |        |
-| 2   | !Wire Data | B1     |
-| 3   | GND        |        |
-| 4   | Cathode Bank 1 |    |
-| 5   | Input 1    | C4     |
-| 6   | Input 2    | D3     |
-| 7   | Input 3    | C5     |
-| 8   | Input 4    | D2     |
+| Nr. |Comment     |Arduino |IDE |
+|----:|------------|--------|----|
+| 1   | +5V 1Wire  |        |    |
+| 2   | !Wire Data | B1     |9   |
+| 3   | GND        |        |    |
+| 4   | Cathode Bank 1 |    |    |
+| 5   | Input 1    | C4     |18  |
+| 6   | Input 2    | D3     |3   |
+| 7   | Input 3    | C5     |19  |
+| 8   | Input 4    | D2     |2   |
 
 ## Connector K3 (Digital In Bank 2 + 5V)
 
-| Nr. |Comment     |Arduino |
-|----:|------------|--------|
+| Nr. |Comment     |Arduino |IDE |
+|----:|------------|--------|----|
 | 1   | Cathode Bank 1 |    |
-| 2   | Input 5    | C6     |
-| 3   | Input 6    | D0     |
+| 2   | Input 5    | C6     |1   |
+| 3   | Input 6    | D0     |2
 | 4   | Input 7    | C7     |
-| 5   | Input 8    | D1     |
+| 5   | Input 8    | D1     |1
 | 6   | NC         |        |
 | 7   | GND        |        |
 | 8   | +5V        |        |
