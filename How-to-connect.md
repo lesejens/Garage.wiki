@@ -29,8 +29,8 @@
 | Nr. |Comment     |Arduino |IDE |
 |----:|------------|--------|----|
 | 1   | Cathode Bank 1 |    |
-| 2   | Input 5    | C6     |1   |
-| 3   | Input 6    | D0     |2
+| 2   | Input 5    | C6     |   |
+| 3   | Input 6    | D0     |0
 | 4   | Input 7    | C7     |
 | 5   | Input 8    | D1     |1
 | 6   | NC         |        |
