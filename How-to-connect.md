@@ -1,19 +1,19 @@
 ## Connector K1 (Digital Out)
 
-| Nr. |Comment     |Arduino |
-|----:|------------|--------|
-| 1   | Output 1   | D7     |
-| 2   | Output 2   | D6     |
-| 3   | Output 3   | D5     |
-| 4   | Output 4   | D4     |
-| 5   | Output 5   | C1     |
-| 6   | Output 6   | C0     |
-| 7   | Output 7   | C2     |
-| 8   | Output 8   | C3     |
+| Nr. |Comment     |Arduino |IDE-Pin|
+|----:|------------|--------|-------|
+| 1   | Output 1   | D7     |7      |
+| 2   | Output 2   | D6     |6      |
+| 3   | Output 3   | D5     |5      |
+| 4   | Output 4   | D4     |4      |
+| 5   | Output 5   | C1     |15     |
+| 6   | Output 6   | C0     |14     |
+| 7   | Output 7   | C2     |16     |
+| 8   | Output 8   | C3     |17     |
 
 ## Connector K2 (Digital In Bank 1 + 1Wire Bus)
 
-| Nr. |Comment     |Arduino |IDE |
+| Nr. |Comment     |Arduino |IDE-Pin |
 |----:|------------|--------|----|
 | 1   | +5V 1Wire  |        |    |
 | 2   | !Wire Data | B1     |9   |
